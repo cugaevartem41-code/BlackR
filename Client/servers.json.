@@ -3,7 +3,7 @@
     "number": "1",
     "name": "Moscow RP",
     "color": "FF0000",
-    "dopname": "MOSCOW",
+    "dopname": "МОСКВА",
     "maxonline": 1000,
     "online": 1,
     "ip": "188.127.241.74",
