@@ -1,0 +1,14 @@
+[
+  {
+    "number": "1",
+    "name": "Moscow RP",
+    "color": "FF0000",
+    "dopname": "MOSCOW",
+    "maxonline": 1000,
+    "online": 1,
+    "ip": "188.127.241.74",
+    "port": 3767,
+    "id": 1,
+    "url": ""
+  }
+]
